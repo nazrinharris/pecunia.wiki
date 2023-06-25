@@ -1,3 +1,5 @@
+> Somewhat outdated, but not too different from what I have right now (26th June 2023)
+
 Here, I will explain the app's architecture. It is kind of a frankenstein of Clean Architecture and simplified DDD and with a whole shaker of my preferences. It's divided into three main folders:
 1. `core` - for all components that can be shared, or things that just doesn't really fit the other two.
 2. `features` - pretty self-explanatory, for example `auth`, `accounts`, `transactions`, `budgets`, etc.
