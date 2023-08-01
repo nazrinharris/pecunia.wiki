@@ -27,7 +27,7 @@ In the case of multi-currency transactions, an `exchangeRate` is applied to the 
 
 ## Assertions
 1. If `exchangeRate` is provided, then the multiplication of `sourceTransactionAmount` and `exchangeRate` must equal to `destinationTransactionAmount` (considering rounding and precision policies).
-2. If `exchangeRate` is provided, `sourceAccount` and `destinationAccount`'s  currencies must be equal 
+2. If `exchangeRate` is not provided, `sourceAccount` and `destinationAccount`'s  currencies must be equal 
 3. There will be two `exchangeRates` one for their respective `debit`/`credit` transactions. Both `exchangeRate`s are calculated using the set `baseAmount` and `targetAmount` (of which is swapped depending on if its a `debit` or `credit` transaction), and the assertion would be to ensure the `credit` `exchangeRate` is a reciprocal of the `debit` `exchangeRate`.
 
 ## Transaction Types
