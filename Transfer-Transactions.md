@@ -1,5 +1,3 @@
-> GPT-Assisted
-
 # Transfer Transactions
 A transfer transaction involves moving funds from one account (sourceAccount) to another (destinationAccount).
 
