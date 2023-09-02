@@ -1,3 +1,11 @@
+## Todo
+1. Add explanation regarding `baseAmount`, `targetAmount` and `transactionAmount` in a more "friendly" or "humanly" manner. Explain how both of these doesn't necessarily mean the actual transactional amount, and that it works in tandem with the type of transaction.
+2. Explain the supposed restrictions made to some fields (i.e. currency) when certain criterions are met (i.e. type of transaction.)
+3. Turn the documentation copy-paste into an expandable section (if possible.)
+4. Explain also the nuance of `exchangeRate`, that is, how it specifically means `baseAmount * exchangeRate`. Therefore to get the `baseAmount`, it'll be `targetAmount * 1/exchangeRate`.
+
+---
+
 Transactions are the backbone of the app (obviously) and the way I designed the data structure of the transactions aims to be simple and robust. Whether I achieved that is up for debate.
 
 # `Transaction` Entity
